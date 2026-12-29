@@ -1,0 +1,20 @@
+.btc-price-box {
+    spacing: 4px;
+}
+
+.btc-price-label {
+    font-feature-settings: "tnum";
+}
+
+.btc-price-up {
+    color: #2ec27e;
+}
+
+.btc-price-down {
+    color: #e01b24;
+}
+
+.btc-price-subtle {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.7);
+}

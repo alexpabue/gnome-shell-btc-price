@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.btc-price" path="/org/gnome/shell/extensions/btc-price/">
+    <key name="currency" type="s">
+      <choices>
+        <choice value="eur"/>
+        <choice value="usd"/>
+      </choices>
+      <default>'eur'</default>
+      <summary>Display currency</summary>
+      <description>Currency to display the Bitcoin price in ('eur' or 'usd').</description>
+    </key>
+  </schema>
+</schemalist>

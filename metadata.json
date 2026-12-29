@@ -1,0 +1,16 @@
+{
+  "uuid": "btc-price@alexpabue.github.io",
+  "name": "Bitcoin Price (EUR / USD)",
+  "description": "Displays the current Bitcoin price in euros (€) or US dollars ($) in the GNOME top bar with green/red movement coloring and a currency switcher.",
+  "url": "https://github.com/alexpabue/gnome-shell-btc-price",
+  "settings-schema": "org.gnome.shell.extensions.btc-price",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ]
+}
